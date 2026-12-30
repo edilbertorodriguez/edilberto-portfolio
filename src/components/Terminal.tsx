@@ -150,7 +150,7 @@ const helpText = [
   '  skills     Technical competencies',
   '  projects   Engineering projects',
   '  project    View an individual project',
-  '  resume     View available resume versions',
+  '  resume     Open network operations resume',
   '  github     Open GitHub profile',
   '  certs      Certifications',
   '  ls         List directory contents',
@@ -409,7 +409,7 @@ export default function Terminal() {
       
       case 'resume': {
           window.open(
-            '/resumes/Edilberto_Rodriguez_Engineering_Resume_2026.pdf',
+            '/resumes/Edilberto_Rodriguez_Network_Operations.pdf',
             '_blank',
             'noopener,noreferrer'
           )
@@ -417,13 +417,9 @@ export default function Terminal() {
           output = [
             'EDILBERTO RODRIGUEZ — RESUME CENTER',
             '',
-            '[AVAILABLE] Infrastructure & Security Engineering',
+            '[AVAILABLE] Network Operations / Linux Infrastructure',
             '',
-            'Opening engineering resume (PDF)...',
-            '',
-            'Additional specialized versions planned:',
-            '  Cybersecurity / Blue Team',
-            '  Satellite Communications & Space Systems',
+            'Opening network operations resume (PDF)...',
             '',
             'Portfolio: www.edilbertorodriguez.com',
           ]
