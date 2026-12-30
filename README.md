@@ -41,7 +41,7 @@ resume
 neofetch
 ```
 
-Command history and Tab completion are supported. The terminal **does not execute OS commands, provide SSH access, or connect to my private homelab**. The `resume` command currently presents a résumé center; downloadable PDFs are planned.
+Command history and Tab completion are supported. The terminal **does not execute OS commands, provide SSH access, or connect to my private homelab**. The `resume` command opens the [network operations résumé](public/resumes/Edilberto_Rodriguez_Network_Operations.pdf).
 
 ## Technology stack
 
