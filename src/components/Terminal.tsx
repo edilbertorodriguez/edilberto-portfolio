@@ -23,11 +23,13 @@ const directories: Record<string, string[]> = {
     'terraform',
     'aegis-control',
     'terratech',
+    'dual-isp',
   ],
   '/projects/security-lab': ['README.md'],
   '/projects/homelab': ['README.md'],
   '/projects/terraform': ['README.md'],
   '/projects/aegis-control': ['README.md'],
+  '/projects/dual-isp': ['README.md'],
   '/projects/terratech': ['README.md'],
   '/experience': ['README.md'],
 }
@@ -37,9 +39,9 @@ const files: Record<string, string[]> = {
     'Edilberto Rodriguez',
     'Infrastructure & Security Engineer',
     '',
-    'Engineering professor and technical professional',
-    'focused on cybersecurity, networks, infrastructure,',
-    'automation, and satellite communications.',
+    'I want to enable communications through space.',
+    'I work on Linux infrastructure, resilient networks',
+    'and defensive security.',
   ],
   '/skills.txt': [
     '[INFRASTRUCTURE]',
@@ -62,9 +64,9 @@ const files: Record<string, string[]> = {
     'Blue Team Level 1 (BTL1)',
     'Google Cybersecurity Certificate',
     '',
-    '[PLANNED]',
-    'CompTIA Security+',
-    'CompTIA CySA+',
+    '[CURRENT STUDIES]',
+    'Cisco CCNA',
+    'NVIDIA AI Infrastructure and Operations',
   ],
   '/contact.txt': [
     'GitHub: github.com/edilbertorodriguez',
@@ -105,6 +107,13 @@ const files: Record<string, string[]> = {
     'VMs, Docker, API services, and agent orchestration.',
     '',
     'Focus: Defensive security workflow automation.',
+  ],
+  '/projects/dual-isp/README.md': [
+    'Ground Station Failover | Cisco CML',
+    'OSPF + BFD / HSRP / BGP next-hop tracking',
+    'HTTP interruption: 43.694 s to 3.016 s mean',
+    '3 of 3 optimized trials under 5 seconds',
+    'https://github.com/edilbertorodriguez/networking-labs/tree/main/dual-isp-resilience',
   ],
   '/projects/terratech/README.md': [
     'TERRATECH — SATELLITE & IoT TELEMETRY',
@@ -157,7 +166,7 @@ const helpText = [
   '  cat README.md',
   '  cd ..',
   '  cd ~',
-  '  project terratech',
+  '  project dual-isp',
   '  project aegis-control',
 ]
 
@@ -297,8 +306,8 @@ export default function Terminal() {
             'OS: Edilberto.OS 1.0 (Simulated)',
             'Role: Infrastructure & Security Engineer',
             'Shell: portfolio-shell',
-            'Focus: Blue Team / Networks / Automation',
-            'Projects: 5',
+            'Focus: Linux / Security / Satellite networks',
+            'Projects: 6',
             'Certifications: BTL1, Google Cybersecurity',
             'Environment: Browser-based simulation',
         ]
@@ -332,6 +341,7 @@ export default function Terminal() {
             '  terraform',
             '  aegis-control',
             '  terratech',
+            '  dual-isp',
             '',
             'Example: project terratech',
             ]
@@ -358,6 +368,7 @@ export default function Terminal() {
           '03  Automated VM Provisioning',
           '04  Aegis Control - Security Automation',
           '05  TerraTech - Satellite & IoT Telemetry',
+          '06  Ground Station Failover - Dual ISP',
           '',
           'Explore with: cd projects',
         ]

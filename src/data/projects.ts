@@ -14,6 +14,27 @@ export type Project = {
 
 export const projects: Project[] = [
 {
+  id: 'dual-isp',
+  number: '06',
+  title: 'Ground Station Failover',
+  category: 'NETWORK OPERATIONS / DUAL ISP',
+  status: 'Validated in Cisco CML',
+  summary: 'I cut the measured HTTP interruption by 93.1% in a simulated ground station, from 43.694 seconds at baseline to a mean of 3.016 seconds across three optimized trials.',
+  challenge: 'A backup ISP was available, but a Linux client still lost access to the remote application when I stopped the primary router. Which part of the path delayed recovery?',
+  solution: 'I added BFD to the OSPF adjacency and shortened the VLAN 30 HSRP timers. The server reply gap still exceeded the gateway gap by 3.281 seconds. I then reduced the backup router’s BGP next-hop trigger delay from five seconds to one.',
+  technologies: ['Cisco CML', 'BGP', 'OSPF', 'BFD', 'HSRP', 'Linux', 'Python', 'SNMPv3'],
+  highlights: [
+    'Compared HTTP probes with independent gateway and server pings, traceroutes and router logs.',
+    'Tracked six devices with a Python SNMPv3 dashboard and collected centralized syslog.',
+    'Confirmed traffic moved to ISP-B and returned to ISP-A after the primary router restarted.',
+  ],
+  results: [
+    'All three optimized trials met the five-second target. Each recorded two HTTP timeouts during failover and none during observed failback.',
+    'In the final trial, HTTP recovered about 126 seconds before the iBGP hold timer expired.',
+    'The measurement spans the first failed request start to the next successful request start. Probe timing limits precision. This lab exercised terrestrial routing, not a live satellite link.',
+  ],
+},
+{
   id: 'security-lab',
   number: '01',
   title: 'Security Operations Laboratory',

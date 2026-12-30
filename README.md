@@ -13,6 +13,7 @@ This repository contains my personal engineering portfolio, built to present han
 
 | Project | Engineering focus | Evidence in the portfolio |
 | --- | --- | --- |
+| **[Ground Station Failover](https://github.com/edilbertorodriguez/networking-labs/tree/main/dual-isp-resilience)** | Cisco CML, BGP, OSPF, BFD, HSRP and SNMPv3 | HTTP interruption fell from 43.694 s to a three-run mean of 3.016 s |
 | **Security Operations Laboratory** | Wazuh, Security Onion, Velociraptor, MISP | Interactive SOC overview and a documented Wazuh real-time file integrity monitoring test with sanitized evidence |
 | **Segmented Homelab Infrastructure** | Proxmox VE, VLANs, routing, secure remote access | Interactive logical network architecture and implementation details |
 | **Automated VM Provisioning** | Terraform, Ubuntu cloud-init, Proxmox | Provisioning architecture, verified lab outcomes, and an illustrative sanitized configuration example |
@@ -31,6 +32,7 @@ whoami
 skills
 projects
 project terratech
+project dual-isp
 cd projects
 ls
 cat certs.txt
