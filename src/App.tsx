@@ -7,6 +7,14 @@ import { getProject } from './data/projects'
 
 
 const projects = [
+  {
+    id: 'dual-isp',
+    number: '06',
+    type: 'NETWORK OPERATIONS',
+    title: 'Ground Station Failover',
+    description: 'I stopped the primary edge router in Cisco CML and measured HTTP recovery over a second ISP. Three optimized trials averaged 3.016 seconds.',
+    stack: ['BGP', 'OSPF', 'BFD', 'HSRP', 'SNMPv3'],
+  },
 
   {
 
@@ -97,7 +105,7 @@ const specialties = [
 
   { icon: '⚙', name: 'Automation', summary: 'Terraform · Docker · Scripting' },
 
-  { icon: '✧', name: 'Space Systems', summary: 'Satellite communications · Emerging systems' },
+  { icon: '✧', name: 'Space Systems', summary: 'Ground networks · Satellite telemetry' },
 
 ]
 
@@ -192,17 +200,17 @@ function App() {
 
             <div className="eyebrow mb-7"><span className="status-dot" /> SYSTEMS ONLINE <span className="text-slate-600">//</span> PORTFOLIO v1.0</div>
 
-            <p className="mb-3 font-mono text-sm uppercase tracking-[.25em] text-cyan-300">Engineering the systems behind what's next</p>
+            <p className="mb-3 font-mono text-sm uppercase tracking-[.25em] text-cyan-300">Satellite communications · Ground systems</p>
 
             <h1 className="hero-title text-5xl font-extrabold leading-[1.04] tracking-tight sm:text-6xl xl:text-7xl">Edilberto<br /><span className="gradient-text">Rodriguez.</span></h1>
 
             <p className="mt-7 max-w-lg text-xl font-medium text-slate-200">Infrastructure & Security Engineer</p>
 
-            <p className="mt-4 max-w-xl leading-8 text-slate-400">Building resilient networks, secure platforms, and automated infrastructure—with an eye toward the future of connected and space-based systems.</p>
+            <p className="mt-4 max-w-xl leading-8 text-slate-400">I want to enable communications through space. I build Linux systems, test network failover and investigate security events to understand what keeps remote sites connected.</p>
 
             <div className="mt-9 flex flex-wrap gap-3">
 
-              <a href="#projects" className="primary-btn">Explore my work <span aria-hidden="true">↗</span></a>
+              <button type="button" className="primary-btn" onClick={() => openProject('dual-isp')}>Explore ground station failover <span aria-hidden="true">↗</span></button>
 
               <a href="https://github.com/edilbertorodriguez" className="secondary-btn" target="_blank" rel="noreferrer">View GitHub ↗</a>
 
@@ -254,7 +262,7 @@ function App() {
                   <h2 className="section-title">Featured projects</h2>
                 </div>
                 <p className="max-w-md text-sm leading-7 text-slate-400">
-                  Practical environments built to explore, validate, and document engineering skills.
+                  Explore the lab evidence, design decisions and tradeoffs behind each project.
                 </p>
               </div>
               <div className="mt-10 grid gap-5 lg:grid-cols-3">

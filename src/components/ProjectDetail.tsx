@@ -62,6 +62,19 @@ export default function ProjectDetail({
           </p>
         </section>
       </div>
+      {project.id === 'dual-isp' && (
+        <figure className="my-8">
+          <a href="/images/dual-isp-recovery.png" target="_blank" rel="noreferrer">
+            <img className="block h-auto w-full rounded-xl" width="2080" height="1184"
+              src="/images/dual-isp-recovery.png"
+              alt="HTTP interruption fell from 43.694 seconds to 10.545 with BFD, 6.027 with HSRP tuning and 3.016 after BGP tuning." />
+          </a>
+          <figcaption className="mt-4 flex flex-wrap gap-5 text-sm text-cyan-300">
+            <a className="underline underline-offset-4" href="https://github.com/edilbertorodriguez/networking-labs/tree/main/dual-isp-resilience" target="_blank" rel="noreferrer">Topology and failover evidence ↗</a>
+            <a className="underline underline-offset-4" href="https://github.com/edilbertorodriguez/networking-labs/blob/main/dual-isp-resilience/data/trials.csv" target="_blank" rel="noreferrer">Six trial measurements ↗</a>
+          </figcaption>
+        </figure>
+      )}
       {project.id === 'homelab' && <NetworkArchitecture />}
       {project.id === 'terratech' && <TerraTechArchitecture />}
       {project.id === 'security-lab' && <SOCArchitecture />}
